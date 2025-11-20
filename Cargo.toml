@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-age = "0.10.0"
+age = "0.10.1"
 num_cpus = "1.16.0"
 rand_chacha = { version = "0.3.0", default-features = false}
 rayon = "1.10.0"
